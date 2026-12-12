@@ -1,0 +1,6 @@
+
+# ProcessXTrace - Project Dependencies
+# Requires Python 3.10 or later
+
+psutil>=5.9.8,<8.0
+rich>=13.9.4,<15.0

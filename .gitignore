@@ -1,0 +1,35 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Security reports
+*.json
+*.log
+*.csv
+reports/
+
+# IDE
+.vscode/
+.idea/
+
+# Sensitive files
+.env
+.env.*
+*.pem
+*.key
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# System files
+.DS_Store
+Thumbs.db
